@@ -14,7 +14,7 @@ function App() {
     setResults([]);
 
     try {
-      const response = await fetch("http://localhost:5000/api/search", {
+      const response = await fetch("https://csd.ru.ac.bd/api/search", {
         method: "POST",
         headers: { "Content-Type": "application/json" },
         body: JSON.stringify({ query }),
